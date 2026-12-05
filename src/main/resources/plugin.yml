@@ -1,0 +1,11 @@
+name: BMSDungeonMerchantFix
+version: 1.0.0
+main: BMSDungeonMerchantFix
+api-version: '26.2'
+depend: [MythicMobs, MythicCrucible]
+commands:
+  bmsmerchantfix:
+    permission: bms.merchant.admin
+permissions:
+  bms.merchant.admin:
+    default: op

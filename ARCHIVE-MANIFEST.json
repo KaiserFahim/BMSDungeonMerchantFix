@@ -1,0 +1,23 @@
+{
+  "name": "BMSDungeonMerchantFix",
+  "repo": "BMSDungeonMerchantFix",
+  "version": "1.0.0",
+  "live": true,
+  "artifact": "artifacts/BMSDungeonMerchantFix-1.0.0.jar",
+  "sha256": "5ac94af602be06bab6f88407af2284d48dd058379e0c3188c7356836d9f5a1bb",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "BMSDungeonMerchantFix",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\item_fixes_20261031\\BMSDungeonMerchantFix.java",
+      "sha256": "9747a5407940ed8ceb01244d38fc4b61d2f6b39e8e847a421f9eb8ae3ef73167",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\item_fixes_20261031\\BMSDungeonMerchantFix-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
